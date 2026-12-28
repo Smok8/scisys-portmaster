@@ -2,9 +2,9 @@
 
 [![Descargar v6](https://img.shields.io/badge/Descargar-v6-blue)](https://github.com/Smok8/scisys-portmaster/releases/download/v6/scisys-portmaster-v6.zip)
 
-| Portada | Electronic Trio |
-|---|---|
-| [![Portada](screenshots/cover.png)](screenshots/cover.png) | [![Electronic Trio](screenshots/electrio.png)](screenshots/electrio.png) |
+| Portada | Electronic Trio | La Trio original y la consolita |
+|---|---|---|
+| [![Portada](screenshots/cover.png)](screenshots/cover.png) | [![Electronic Trio](screenshots/electrio.png)](screenshots/electrio.png) | [![La Electronic Trio original junto a la consolita con la colección](screenshots/trio-original.jpg)](screenshots/trio-original.jpg) |
 
 Veinte ordenadores dedicados SciSys de los años 80 en la consolita:
 Sensor Chess, Chess Companion, President Chess, Superstar 28K, Electronic
