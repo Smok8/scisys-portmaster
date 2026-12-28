@@ -1,0 +1,36 @@
+[config]
+deadzone_triggers = 3000
+mouse_scale = 4096
+mouse_delay = 16
+
+[controls]
+# Colección SciSys — cursor + teclas. gptokeyb nombra por posición:
+# a=sur (rótulo B), b=este (rótulo A), x=oeste (rótulo Y), y=norte (rótulo X)
+# v5: back (Select) sin tecla para que el combo Select+Start salga limpio;
+# mapearlo a Esc metía a MAME en modo UI y la salida se hacía lenta.
+exclusive = false
+back = ""
+guide = ""
+start = tab
+a = leftctrl
+b = mouse_left
+x = l
+y = n
+l1 = t
+l2 = m
+l3 = 6
+r1 = p
+r2 = 1
+r3 = 2
+up = mouse_movement_up
+down = mouse_movement_down
+left = mouse_movement_left
+right = mouse_movement_right
+left_analog_up = mouse_movement_up
+left_analog_down = mouse_movement_down
+left_analog_left = mouse_movement_left
+left_analog_right = mouse_movement_right
+right_analog_up = 3
+right_analog_down = 4
+right_analog_left = 5
+right_analog_right = 6
